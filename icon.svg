@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="在文件夹中显示">
+  <g fill="none" stroke="#1f6feb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7.5 26 V10 H13.5 L15.5 13 H24.5 V16"/>
+    <path d="M7.5 26 L11.5 17 H28.5 L24.5 26 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+{
+  "name": "dsh-workspace-reveal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "工作区定位插件：在工作区右键菜单增加「在文件夹中显示」。",
+  "author": "YoakeLight",
+  "license": "MIT",
+  "type": "module",
+  "icon": "icon.svg",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "engines": { "dsh": ">=0.2.2-rc.5" },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-context-menu"
+      ],
+      "platform": "web"
+    }
+  }
+}
